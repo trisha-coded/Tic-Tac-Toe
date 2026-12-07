@@ -41,3 +41,6 @@ or diagonal wins.
 
 If the board fills without a winner, the
 game ends in a draw.
+
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/a0d3c5a6-5092-4dc1-bca6-e5e69840839f" />
+
